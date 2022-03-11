@@ -1,3 +1,8 @@
+# Week 3
+# Week 2
+# Week 1
+
+
 # Week 0 
 * Data Structure
    - method of organizing data
