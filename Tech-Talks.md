@@ -11,6 +11,14 @@
    - Dequeue = tail remains constant
    - Add = remove from tail
    - Remove = remove from head 
+* Challenge 
+   - Set up 2 queues
+   - Dequeue 2 queues, make 3rd queue in-between the 2 queues
+   - Build a queue
+
+public class Queue<T> implements Iterable<T> {
+    LinkedList<T> head, tail;
+ - Generic data type
 
 
 
