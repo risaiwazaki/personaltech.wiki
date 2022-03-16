@@ -1,3 +1,18 @@
+# Week 1
+* Linked Lists
+   - Circle queues
+   - Stacks
+     - push (enqueue, push/add)
+     - pop (dequeue, remove/pop/delete)
+* Queue
+   - Has a linked list
+   - Full with test data
+   - As we add to the queue, the head remains constant 
+   - Dequeue = tail remains constant
+   - Add = remove from tail
+   - Remove = remove from head 
+
+
 
 # Week 0 
 * Data Structure
@@ -11,4 +26,3 @@
 
 # Week 3
 # Week 2
-# Week 1
