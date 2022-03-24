@@ -1,3 +1,28 @@
+# Week 2
+* Calculator using Stacks, ArrayLists
+   - In mathematics, an expression or mathematical expression is a finite combination of symbols that is well-formed according to rules that depend on the context.
+   - Define data structures
+ // Helper definition for supported operators
+    private final Map<String, Integer> OPERATORS = new HashMap<>();
+    {
+        // Map<"token", precedence>
+        OPERATORS.put("*", 3);
+        OPERATORS.put("/", 3);
+        OPERATORS.put("%", 3);
+        OPERATORS.put("+", 4);
+        OPERATORS.put("-", 4);
+    }
+
+    - Define symbols
+// Helper definition for supported operators
+    private final Map<String, Integer> SEPARATORS = new HashMap<>();
+    {
+        // Map<"separator", not_used>
+        SEPARATORS.put(" ", 0);
+        SEPARATORS.put("(", 0);
+        SEPARATORS.put(")", 0);
+    }
+
 # Week 1
 * Linked Lists
    - Circle queues
@@ -33,4 +58,3 @@ public class Queue<T> implements Iterable<T> {
 
 
 # Week 3
-# Week 2
