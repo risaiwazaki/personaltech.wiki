@@ -2,7 +2,11 @@
 * Calculator using Stacks, ArrayLists
    - In mathematics, an expression or mathematical expression is a finite combination of symbols that is well-formed according to rules that depend on the context.
    - Define data structures
- // Helper definition for supported operators
+
+
+
+
+// Helper definition for supported operators
     private final Map<String, Integer> OPERATORS = new HashMap<>();
     {
         // Map<"token", precedence>
@@ -14,6 +18,8 @@
     }
 
     - Define symbols
+
+
 // Helper definition for supported operators
     private final Map<String, Integer> SEPARATORS = new HashMap<>();
     {
