@@ -6,7 +6,7 @@
 
 
 
-// Helper definition for supported operators
+       - // Helper definition for supported operators
     private final Map<String, Integer> OPERATORS = new HashMap<>();
     {
         // Map<"token", precedence>
@@ -17,10 +17,10 @@
         OPERATORS.put("-", 4);
     }
 
-    - Define symbols
+  - Define symbols
 
 
-// Helper definition for supported operators
+     - // Helper definition for supported operators
     private final Map<String, Integer> SEPARATORS = new HashMap<>();
     {
         // Map<"separator", not_used>
